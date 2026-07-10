@@ -101,13 +101,18 @@ function App() {
         <a className="brand-link" href="#top" aria-label="V7 Games home">
           V7 Games
         </a>
-        <nav className="header-links" aria-label="Social links">
-          {platformLinks.map((link) => (
-            <ExternalLink key={link.key} href={link.href}>
-              {link.label}
-            </ExternalLink>
-          ))}
-        </nav>
+        <div className="header-actions">
+          <nav className="header-links" aria-label="Social links">
+            {platformLinks.map((link) => (
+              <ExternalLink key={link.key} href={link.href}>
+                {link.label}
+              </ExternalLink>
+            ))}
+          </nav>
+          <ExternalLink className="header-watch" href={heroLinks.twitch}>
+            Watch
+          </ExternalLink>
+        </div>
       </header>
 
       <section className="hero" id="top" aria-labelledby="hero-title">
@@ -134,8 +139,20 @@ function App() {
         </div>
 
         <aside className="hero-visual" aria-label="V7 Games brand visual">
-          <div className="logo-card">
-            <img src={brandAssets.avatar} alt="V7 Games logo" />
+          <div className="profile-card">
+            <div className="profile-image">
+              <img src={brandAssets.avatar} alt="V7 Games logo" />
+            </div>
+            <div className="profile-meta">
+              <span className="live-dot">Online</span>
+              <h2>Vecto007R</h2>
+              <p>V7 Games Community</p>
+              <div className="profile-tags" aria-label="Profile status">
+                <span>Online</span>
+                <span>Creator</span>
+                <span>Community</span>
+              </div>
+            </div>
           </div>
         </aside>
       </section>
@@ -165,7 +182,7 @@ function App() {
           <p className="eyebrow">About</p>
           <h2 id="about-title">Про Vecto007R</h2>
         </div>
-        <div className="text-column">
+        <div className="text-column accent-copy">
           <p>Vecto007R - стрімер, геймер і засновник V7 Games Community.</p>
           <p>
             Тут живі стріми, командна гра, клатч-моменти, спілкування з глядачами,

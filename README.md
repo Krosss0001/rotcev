@@ -1,6 +1,6 @@
 # Vecto007R V7 Games Community
 
-Premium one-page streamer landing page and link-in-bio website for Vecto007R, V7 Games, and V7 Community. The site uses a dark graphite command-center visual system with electric blue HUD panels, glassmorphism cards, responsive platform links, battlestation specs, schedule information, and community calls to action.
+Premium one-page streamer identity and link-in-bio website for Vecto007R, V7 Games, and V7 Community. The site uses a restrained black graphite visual system, strong typography, real V7 brand assets, clear platform links, battlestation specs, community rules, and focused calls to action.
 
 ## Install
 
@@ -34,4 +34,4 @@ The production output is generated in `dist/`.
 
 ## Brand Assets
 
-The current build uses an inline CSS/SVG V7-style emblem placeholder. If official assets are added later, place them under `public/brand/` and update the React component to render those files only after confirming they exist.
+The current build uses the real assets in `public/brand/`, including the V7 avatar and hero banner. Keep important copy as HTML text rather than baking it into images.
